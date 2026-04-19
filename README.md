@@ -22,7 +22,6 @@ https://github.com/user-attachments/assets/b1a7b1f1-6008-4ce5-8294-8f7582b2383b
 
 https://github.com/user-attachments/assets/f936be2c-a79a-4e09-aa3f-25110907a565
 
-### Apk File: [ML Translate App](https://github.com/Abhidhimann/mlTranslateApp/blob/translate_app_dev/app/release/app-release.apk.zip)
 
 ## Suggestions and Feedback
 
