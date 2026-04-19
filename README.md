@@ -1,4 +1,4 @@
-## ML Translate App by Abhishek
+## ML Translate App by Naresh Barua (ifelseghost)
 
 This Android application offers offline translation services using the powerful features of [google ml kit](https://developers.google.com/ml-kit).
 
@@ -28,6 +28,6 @@ https://github.com/user-attachments/assets/f936be2c-a79a-4e09-aa3f-25110907a565
 
 If you have any suggestions or feedback regarding the project, please feel free to reach out to me:
 
-- **Email**: [abhishekdhimaniitg@gmail.com](mailto:abhishekdhimaniitg@gmail.com)
+- **Email**: [nareshbarua72@gmail.com](mailto:nareshbarua72@gmail.com)
 
 Your input is greatly appreciated and helps improve the project!
